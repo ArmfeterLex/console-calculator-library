@@ -2,6 +2,8 @@
 
 Консольный калькулятор на C# с использованием отдельной библиотеки CalculatorLibrary.
 
+<img width="1293" height="471" alt="console-calculator-library" src="https://github.com/user-attachments/assets/17eeab7d-ab02-41d0-be84-06c246e06d93" />
+
 ## Функциональность
 
 - Ввод двух чисел с клавиатуры
